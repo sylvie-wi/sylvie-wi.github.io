@@ -1,0 +1,5 @@
+# robots.txt for https://sylvie-wi.github.io/
+User-agent: *
+Allow: /
+
+Sitemap: https://sylvie-wi.github.io/sitemap.xml

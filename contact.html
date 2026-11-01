@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Me Here // Chenuka Wijesundara</title>
+  <meta name="description" content="Find where Chenuka Wijesundara posts projects, art, models, and dev logs.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="assets/sylvie-logo.png">
+</head>
+<body>
+
+  <!-- Sticky Site Header with Pinned Retro Ribbon -->
+  <header class="site-header">
+    <div class="retro-ribbon">
+      <div class="stripe stripe-1"></div>
+      <div class="stripe stripe-2"></div>
+      <div class="stripe stripe-3"></div>
+      <div class="stripe stripe-4"></div>
+      <div class="stripe stripe-5"></div>
+      <div class="stripe stripe-6"></div>
+      <div class="stripe stripe-7"></div>
+    </div>
+
+    <div class="container">
+      <nav class="nav-bar">
+        <a href="index.html" class="brand-block">
+          <span class="brand-name">Chenuka Wijesundara</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">[HOME]</a></li>
+          <li><a href="games.html" class="nav-link">[GAME-DEV]</a></li>
+          <li><a href="electronics.html" class="nav-link">[ELECTRONICS]</a></li>
+          <li><a href="sidequests.html" class="nav-link">[SIDE QUESTS]</a></li>
+          <li><a href="contact.html" class="nav-link active">[CONTACT]</a></li>
+          <li><button id="crt-toggle" class="crt-toggle-btn" title="Toggle retro CRT scanlines and phosphor bloom">CRT: [OFF]</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Content -->
+  <main class="container">
+    <section class="page-hero">
+      <div class="breadcrumb">
+        <a href="index.html">HOME</a> / <span>FIND ME HERE</span>
+      </div>
+      <h1 class="page-title">Find Me Here</h1>
+      <p class="page-overview">
+        This is where I post updates, dev logs, 3D models, and experiments about my projects across the web:
+      </p>
+    </section>
+
+    <!-- Project Channels Grid -->
+    <div class="cards-grid" style="margin-bottom: 3rem;">
+
+      <!-- 1: GitHub -->
+      <a href="https://github.com/sylvie-wi" target="_blank" rel="noopener noreferrer" class="retro-card">
+        <div class="card-top-stripe" style="background: var(--retro-teal);"></div>
+        <div class="card-body">
+          <span class="card-category">CODE & REPOSITORIES</span>
+          <h3 class="card-title">
+            <span>🐙 GitHub</span>
+            <span style="font-size: 0.9rem; color: var(--retro-teal);">↗</span>
+          </h3>
+          <p class="card-desc">
+            Where my public code repositories, Godot tools, scripts, and open experiments live.
+          </p>
+          <div class="card-arrow" style="margin-top: auto;">
+            <span>github.com/sylvie-wi</span>
+            <span>→</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 2: ArtStation -->
+      <a href="https://www.artstation.com/chenuka_wy" target="_blank" rel="noopener noreferrer" class="retro-card">
+        <div class="card-top-stripe" style="background: var(--retro-orange);"></div>
+        <div class="card-body">
+          <span class="card-category">GAME ART & RENDERS</span>
+          <h3 class="card-title">
+            <span>🎨 ArtStation</span>
+            <span style="font-size: 0.9rem; color: var(--retro-orange);">↗</span>
+          </h3>
+          <p class="card-desc">
+            3D environment art, texture studies, concept artwork, and stylized game assets.
+          </p>
+          <div class="card-arrow" style="margin-top: auto;">
+            <span>artstation.com/chenuka_wy</span>
+            <span>→</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 3: Sketchfab -->
+      <a href="https://sketchfab.com/chenuka_wy" target="_blank" rel="noopener noreferrer" class="retro-card">
+        <div class="card-top-stripe" style="background: var(--retro-peach);"></div>
+        <div class="card-body">
+          <span class="card-category">3D MODELS & VIEWERS</span>
+          <h3 class="card-title">
+            <span>🧊 Sketchfab</span>
+            <span style="font-size: 0.9rem; color: var(--retro-peach);">↗</span>
+          </h3>
+          <p class="card-desc">
+            Interactive real-time 3D models, props, and vehicle assets viewable right in your browser.
+          </p>
+          <div class="card-arrow" style="margin-top: auto;">
+            <span>sketchfab.com/chenuka_wy</span>
+            <span>→</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 4: YouTube -->
+      <a href="https://www.youtube.com/@chenuka_wy" target="_blank" rel="noopener noreferrer" class="retro-card">
+        <div class="card-top-stripe" style="background: var(--retro-red);"></div>
+        <div class="card-body">
+          <span class="card-category">DEVLOGS & SHOWCASES</span>
+          <h3 class="card-title">
+            <span>📺 YouTube</span>
+            <span style="font-size: 0.9rem; color: var(--retro-red);">↗</span>
+          </h3>
+          <p class="card-desc">
+            Video devlogs, gameplay showcases, physics demos, and system breakdowns.
+          </p>
+          <div class="card-arrow" style="margin-top: auto;">
+            <span>youtube.com/@chenuka_wy</span>
+            <span>→</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 5: TikTok -->
+      <a href="https://www.tiktok.com/@chenuka_wy" target="_blank" rel="noopener noreferrer" class="retro-card">
+        <div class="card-top-stripe" style="background: var(--retro-sage);"></div>
+        <div class="card-body">
+          <span class="card-category">SHORT CLIPS & SNIPPETS</span>
+          <h3 class="card-title">
+            <span>📱 TikTok</span>
+            <span style="font-size: 0.9rem; color: var(--retro-sage);">↗</span>
+          </h3>
+          <p class="card-desc">
+            Bite-sized game dev progress clips, shader previews, and workbench snippets.
+          </p>
+          <div class="card-arrow" style="margin-top: auto;">
+            <span>tiktok.com/@chenuka_wy</span>
+            <span>→</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- Navigation -->
+    <div style="display: flex; justify-content: flex-start; margin-bottom: 4rem;">
+      <a href="index.html" class="btn-retro btn-secondary">← BACK TO HOME</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          CHENUKA WIJESUNDARA · HOSTED ON GITHUB PAGES · NO TRACKERS · JUST VIBES
+        </div>
+        <a href="#" class="footer-back-top">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

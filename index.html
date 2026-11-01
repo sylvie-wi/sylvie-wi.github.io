@@ -1,318 +1,249 @@
 <!DOCTYPE html>
 <html lang="en">
-    <h1>Cyber Glass - Neural Interface Design</h1>
-</html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cyber Glass - Neural Interface Design</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link href="style.css" rel="stylesheet">
-<!--
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chenuka Wijesundara</title>
+  <meta name="description" content="Personal portfolio of Chenuka Wijesundara. Civil engineering student, indie game developer, and electronics tinkerer.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Canonical & Social Meta -->
+  <link rel="canonical" href="https://sylvie-wi.github.io/">
+  <meta property="og:title" content="Chenuka Wijesundara">
+  <meta property="og:description" content="Undergraduate student in Civil Engineering, indie game developer, and electronics tinkerer.">
+  <meta property="og:url" content="https://sylvie-wi.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://sylvie-wi.github.io/assets/card-games.png">
 
-TemplateMo 597 Neural Glass
+  <!-- Structured Data (Schema.org JSON-LD for Google & AI Overviews) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Chenuka Wijesundara",
+    "url": "https://sylvie-wi.github.io/",
+    "jobTitle": "Civil Engineering Student & Indie Game Developer",
+    "description": "Undergraduate student in Civil Engineering, indie game developer working with Godot, and hardware/electronics hobbyist.",
+    "sameAs": [
+      "https://github.com/sylvie-wi",
+      "https://www.artstation.com/chenuka_wy",
+      "https://sketchfab.com/chenuka_wy",
+      "https://www.youtube.com/@chenuka_wy",
+      "https://www.tiktok.com/@chenuka_wy"
+    ],
+    "knowsAbout": [
+      "Civil Engineering",
+      "Structural Mechanics",
+      "Game Development",
+      "Godot Engine",
+      "Electronics",
+      "3D Modeling"
+    ]
+  }
+  </script>
 
-https://templatemo.com/tm-597-neural-glass
-
--->
-    <style>
-       
-    </style>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="assets/sylvie-logo.png">
 </head>
 <body>
-    <!-- Epic Neural Background -->
-    <div class="neural-background"></div>
-    
-    <!-- Floating Geometric Shapes -->
-    <div class="geometric-shapes">
-        <div class="shape"></div>
-        <div class="shape"></div>
-        <div class="shape"></div>
-        <div class="shape"></div>
+
+  <!-- Sticky Site Header with Pinned Retro Ribbon -->
+  <header class="site-header">
+    <div class="retro-ribbon">
+      <div class="stripe stripe-1"></div>
+      <div class="stripe stripe-2"></div>
+      <div class="stripe stripe-3"></div>
+      <div class="stripe stripe-4"></div>
+      <div class="stripe stripe-5"></div>
+      <div class="stripe stripe-6"></div>
+      <div class="stripe stripe-7"></div>
     </div>
 
-    <!-- Neural Network Lines -->
-    <div class="neural-lines">
-        <div class="neural-line"></div>
-        <div class="neural-line"></div>
-        <div class="neural-line"></div>
+    <div class="container">
+      <nav class="nav-bar">
+        <a href="index.html" class="brand-block">
+          <span class="brand-name">Chenuka Wijesundara</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link active">[HOME]</a></li>
+          <li><a href="games.html" class="nav-link">[GAME-DEV]</a></li>
+          <li><a href="electronics.html" class="nav-link">[ELECTRONICS]</a></li>
+          <li><a href="sidequests.html" class="nav-link">[SIDE QUESTS]</a></li>
+          <li><a href="contact.html" class="nav-link">[CONTACT]</a></li>
+          <li><button id="crt-toggle" class="crt-toggle-btn" title="Toggle retro CRT scanlines and phosphor bloom">CRT: [OFF]</button></li>
+        </ul>
+      </nav>
     </div>
+  </header>
 
-    <!-- Header -->
-    <header class="glass">
-        <nav>
-            <a href="#home" class="logo">
-                <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" style="stop-color:#e0a3ff"/>
-                            <stop offset="50%" style="stop-color:#ff69b4"/>
-                            <stop offset="100%" style="stop-color:#9370db"/>
-                        </linearGradient>
-                    </defs>
-                    <circle cx="50" cy="30" r="8" fill="url(#logoGradient)" opacity="0.8">
-                        <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
-                    </circle>
-                    <circle cx="30" cy="60" r="6" fill="url(#logoGradient)" opacity="0.6">
-                        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.5s" repeatCount="indefinite"/>
-                    </circle>
-                    <circle cx="70" cy="65" r="7" fill="url(#logoGradient)" opacity="0.7">
-                        <animate attributeName="opacity" values="0.7;1;0.7" dur="1.8s" repeatCount="indefinite"/>
-                    </circle>
-                    <line x1="50" y1="30" x2="30" y2="60" stroke="url(#logoGradient)" stroke-width="2" opacity="0.6">
-                        <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
-                    </line>
-                    <line x1="50" y1="30" x2="70" y2="65" stroke="url(#logoGradient)" stroke-width="2" opacity="0.6">
-                        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite"/>
-                    </line>
-                    <line x1="30" y1="60" x2="70" y2="65" stroke="url(#logoGradient)" stroke-width="2" opacity="0.6">
-                        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.8s" repeatCount="indefinite"/>
-                    </line>
-                </svg>
-                NEURALGLASS
-            </a>
-            <ul class="nav-links">
-                <li><a href="#features">Neural</a></li>
-                <li><a href="#showcase">Matrix</a></li>
-                <li><a href="#timeline">Evolution</a></li>
-                <li><a href="#contact">Connect</a></li>
-                <li><a href="https://example.com" target="_blank" class="external-link">External</a></li>
-</ul>
-            </ul>
-            <div class="mobile-menu-toggle">
-                <div class="hamburger-line"></div>
-                <div class="hamburger-line"></div>
-                <div class="hamburger-line"></div>
-            </div>
-        </nav>
-        <div class="mobile-nav">
-            <a href="#features">Neural</a>
-            <a href="#showcase">Matrix</a>
-            <a href="#timeline">Evolution</a>
-            <a href="#contact">Connect</a>
-            <a href="https://example.com" target="_blank" class="external-link">External</a>
-        </div>
-    </header>
+  <!-- Main Hero & Intro Section -->
+  <main class="container">
+    <section class="hero">
+      <div class="hero-name-block">
+        <h1 class="hero-title">Chenuka Wijesundara</h1>
+      </div>
 
-    <!-- Section 1: Hero -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <div class="hero-subtitle">Welcome to the Future</div>
-            <h1>NEURAL INTERFACE</h1>
-            
-            <div class="hero-description">
-                <p>Experience the convergence of consciousness and technology through quantum-enhanced glassmorphism interfaces. Step into a reality where digital dreams become tangible experiences, transcending the boundaries between mind and machine.</p>
-            </div>
+      <div class="hero-story">
+        <p>
+          I am an undergraduate student in Civil Engineering, but I also have a lot of random stuff as hobbies. Making games, meddling with electronics, and any other random thing my friends invite me to.
+        </p>
+      </div>
 
-            <div class="hero-stats">
-                <div class="hero-stat">
-                    <span class="hero-stat-number">99.9%</span>
-                    <span class="hero-stat-label">Neural Sync Rate</span>
-                </div>
-                <div class="hero-stat">
-                    <span class="hero-stat-number">∞</span>
-                    <span class="hero-stat-label">Processing Power</span>
-                </div>
-                <div class="hero-stat">
-                    <span class="hero-stat-number">0.001</span>
-                    <span class="hero-stat-label">Latency (ms)</span>
-                </div>
-                <div class="hero-stat">
-                    <span class="hero-stat-number">24/7</span>
-                    <span class="hero-stat-label">Neural Access</span>
-                </div>
-            </div>
-            
-            <div class="cta-buttons">
-                <a href="#features" class="cta-button">Initialize Neural Link</a>
-                <a href="#showcase" class="cta-button secondary">Explore Matrix</a>
-            </div>
-        </div>
+      <div class="hero-actions">
+        <a href="#sectors" class="btn-retro btn-primary">EXPLORE MY PROJECTS ↓</a>
+        <a href="contact.html" class="btn-retro btn-secondary">FIND ME ONLINE 📡</a>
+      </div>
     </section>
 
-    <!-- Section 2: Diagonal Features -->
-    <section class="features" id="features">
-        <div class="features-container">
-            <h2 class="section-title">QUANTUM CAPABILITIES</h2>
-            <div class="diagonal-grid">
-                <div class="feature-row">
-                    <div class="feature-content glass">
-                        <div class="feature-icon">🧠</div>
-                        <h3>Neural Processing</h3>
-                        <p>Advanced AI-driven interfaces that adapt to your consciousness patterns, creating personalized digital experiences that evolve with your neural pathways.</p>
-                    </div>
-                    <div class="feature-visual glass"></div>
-                </div>
-                
-                <div class="feature-row">
-                    <div class="feature-content glass">
-                        <div class="feature-icon">⚡</div>
-                        <h3>Quantum Speed</h3>
-                        <p>Instantaneous data processing through quantum tunneling algorithms, delivering response times that exist outside conventional spacetime constraints.</p>
-                    </div>
-                    <div class="feature-visual glass"></div>
-                </div>
-                
-                <div class="feature-row">
-                    <div class="feature-content glass">
-                        <div class="feature-icon">🌐</div>
-                        <h3>Dimensional Sync</h3>
-                        <p>Seamless synchronization across multiple reality layers, ensuring your digital presence remains consistent throughout parallel dimensions.</p>
-                    </div>
-                    <div class="feature-visual glass"></div>
-                </div>
+    <!-- Cards Section: Sectors -->
+    <section id="sectors">
+      <div class="section-header">
+        <h2 class="section-title">Things I Do Outside Civil Engineering</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="cards-grid">
+        
+        <!-- CARD 1: GAMES -->
+        <a href="games.html" class="retro-card">
+          <div class="card-top-stripe" style="background: var(--retro-orange);"></div>
+          <div class="card-media">
+            <img src="assets/card-games.png" alt="Game Development Card Preview">
+          </div>
+          <div class="card-body">
+            <span class="card-category">GAME DEVELOPMENT</span>
+            <h3 class="card-title">
+              Game Development
+              <span style="font-size: 1rem; color: var(--retro-orange);">▶</span>
+            </h3>
+            <p class="card-desc">
+              Custom physics-driven mechanics, localized 3D weather systems, and experimental gameplay built in Godot 4.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Godot 4</span>
+              <span class="tag">GDScript</span>
+              <span class="tag">Custom Shaders</span>
+              <span class="tag">3D Sailing</span>
             </div>
-        </div>
+            <div class="card-arrow">
+              <span>Explore Game Dev</span>
+              <span>→</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- CARD 2: ELECTRONICS -->
+        <a href="electronics.html" class="retro-card">
+          <div class="card-top-stripe" style="background: var(--retro-teal);"></div>
+          <div class="card-media">
+            <img src="assets/card-electronics.png" alt="Electronics Card Preview">
+          </div>
+          <div class="card-body">
+            <span class="card-category">HARDWARE & CIRCUITS</span>
+            <h3 class="card-title">
+              Electronics
+              <span style="font-size: 1rem; color: var(--retro-teal);">⚡</span>
+            </h3>
+            <p class="card-desc">
+              Microcontroller projects, ESP32 telemetry nodes, custom desk macro controllers, and workbench soldering.
+            </p>
+            <div class="card-tags">
+              <span class="tag">ESP32</span>
+              <span class="tag">Arduino</span>
+              <span class="tag">Sensors</span>
+              <span class="tag">Soldering</span>
+              <span class="tag">PCB</span>
+            </div>
+            <div class="card-arrow">
+              <span>Open Electronics Lab</span>
+              <span>→</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- CARD 3: SIDE QUESTS -->
+        <a href="sidequests.html" class="retro-card">
+          <div class="card-top-stripe" style="background: var(--retro-peach);"></div>
+          <div class="card-media">
+            <img src="assets/card-sidequests.png" alt="Side Quests Card Preview">
+          </div>
+          <div class="card-body">
+            <span class="card-category">EXPERIMENTS & PURSUITS</span>
+            <h3 class="card-title">
+              Side Quests
+              <span style="font-size: 1rem; color: var(--retro-peach);">🛠️</span>
+            </h3>
+            <p class="card-desc">
+              Functional 3D CAD modeling, custom 3D prints, retro audio synthesis, and miscellaneous creative experiments.
+            </p>
+            <div class="card-tags">
+              <span class="tag">3D CAD</span>
+              <span class="tag">3D Printing</span>
+              <span class="tag">Sound Design</span>
+              <span class="tag">Maker</span>
+            </div>
+            <div class="card-arrow">
+              <span>View Side Quests</span>
+              <span>→</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
     </section>
 
-    <!-- Section 3: Hexagonal Showcase -->
-    <section class="showcase" id="showcase">
-        <h2 class="section-title">MATRIX PROTOCOLS</h2>
-        <div class="hexagon-container">
-            <div class="hexagon">
-                <div class="hexagon-inner glass">
-                    <div class="hexagon-icon">🔮</div>
-                    <h4>Holographic UI</h4>
-                    <p>3D interfaces projected into reality space</p>
-                </div>
-            </div>
-            <div class="hexagon">
-                <div class="hexagon-inner glass">
-                    <div class="hexagon-icon">🛡️</div>
-                    <h4>Quantum Security</h4>
-                    <p>Unbreakable encryption protocols</p>
-                </div>
-            </div>
-            <div class="hexagon">
-                <div class="hexagon-inner glass">
-                    <div class="hexagon-icon">🚀</div>
-                    <h4>Warp Navigation</h4>
-                    <p>Instant travel between data nodes</p>
-                </div>
-            </div>
-            <div class="hexagon">
-                <div class="hexagon-inner glass">
-                    <div class="hexagon-icon">💎</div>
-                    <h4>Crystal Storage</h4>
-                    <p>Infinite capacity data crystals</p>
-                </div>
-            </div>
-            <div class="hexagon">
-                <div class="hexagon-inner glass">
-                    <div class="hexagon-icon">🎯</div>
-                    <h4>Neural Targeting</h4>
-                    <p>Thought-based interaction systems</p>
-                </div>
-            </div>
-            <div class="hexagon">
-                <div class="hexagon-inner glass">
-                    <div class="hexagon-icon">⭐</div>
-                    <h4>Stellar Network</h4>
-                    <p>Galactic-scale connectivity matrix</p>
-                </div>
-            </div>
+    <!-- Transmissions / Social Links -->
+    <section class="transmissions-bar">
+      <div class="transmissions-header">
+        <div class="transmissions-title">
+          <span>📡</span>
+          <span>FIND ME HERE</span>
         </div>
-    </section>
+        <a href="contact.html" style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--retro-orange); text-decoration: none;">All Project Feeds →</a>
+      </div>
 
-    <!-- Section 4: Timeline -->
-    <section class="timeline" id="timeline">
-        <h2 class="section-title">EVOLUTION TIMELINE</h2>
-        <div class="timeline-container">
-            <div class="timeline-line"></div>
-            
-            <div class="timeline-item">
-                <div class="timeline-content glass">
-                    <div class="timeline-year">2024</div>
-                    <h4>Genesis Protocol</h4>
-                    <p>NeuralGlass is a cutting-edge cyberpunk glassmorphism HTML template featuring a striking purple, pink, and green color palette with futuristic neural network aesthetics.</p>
-                </div>
-                <div class="timeline-dot"></div>
-            </div>
-            
-            <div class="timeline-item">
-                <div class="timeline-content glass">
-                    <div class="timeline-year">2025</div>
-                    <h4>Matrix Integration</h4>
-                    <p>Built with pure HTML/CSS and vanilla JavaScript, it offers smooth scrolling, mobile-responsive navigation with hamburger menu, parallax effects, and dynamic visual elements that respond to user interaction.</p>
-                </div>
-                <div class="timeline-dot"></div>
-            </div>
-            
-            <div class="timeline-item">
-                <div class="timeline-content glass">
-                    <div class="timeline-year">2026</div>
-                    <h4>Quantum Leap</h4>
-                    <p>This HTML CSS template is brought to you by TemplateMo website. Perfect for tech startups, AI companies, gaming platforms, or any project requiring a bold, futuristic web presence.</p>
-                </div>
-                <div class="timeline-dot"></div>
-            </div>
-            
-            <div class="timeline-item">
-                <div class="timeline-content glass">
-                    <div class="timeline-year">2027</div>
-                    <h4>Neural Singularity</h4>
-                    <p>Human consciousness successfully merges with AI systems, creating hybrid intelligences that transcend biological limitations.</p>
-                </div>
-                <div class="timeline-dot"></div>
-            </div>
-        </div>
+      <div class="social-buttons">
+        <a href="https://github.com/sylvie-wi" target="_blank" rel="noopener noreferrer" class="social-btn">
+          <span>🐙</span>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.artstation.com/chenuka_wy" target="_blank" rel="noopener noreferrer" class="social-btn">
+          <span>🎨</span>
+          <span>ArtStation</span>
+        </a>
+        <a href="https://sketchfab.com/chenuka_wy" target="_blank" rel="noopener noreferrer" class="social-btn">
+          <span>🧊</span>
+          <span>Sketchfab</span>
+        </a>
+        <a href="https://www.youtube.com/@chenuka_wy" target="_blank" rel="noopener noreferrer" class="social-btn">
+          <span>📺</span>
+          <span>YouTube</span>
+        </a>
+        <a href="https://www.tiktok.com/@chenuka_wy" target="_blank" rel="noopener noreferrer" class="social-btn">
+          <span>📱</span>
+          <span>TikTok</span>
+        </a>
+      </div>
     </section>
+  </main>
 
-    <!-- Section 5: Contact -->
-    <section class="contact" id="contact">
-        <div class="contact-container">
-            <div class="contact-info glass">
-                <h3>ESTABLISH CONNECTION</h3>
-                <p>Ready to interface with the future? Our neural network specialists are standing by to guide you through the quantum realm of possibilities.</p>
-                <p>Connect through the dimensional gateway and let us initialize your journey into the digital consciousness matrix.</p>
-                
-                <div class="social-links">
-                    <a href="#" class="glass">📡</a>
-                    <a href="#" class="glass">🌐</a>
-                    <a href="#" class="glass">💬</a>
-                    <a href="#" class="glass">📨</a>
-                </div>
-            </div>
-            
-            <div class="contact-form glass">
-                <div class="form-group">
-                    <input type="text" placeholder="Neural ID (Name)" required>
-                </div>
-                <div class="form-group">
-                    <input type="email" placeholder="Quantum Channel (Email)" required>
-                </div>
-                <div class="form-group">
-                    <input type="text" placeholder="Mission Objective (Subject)" required>
-                </div>
-                <div class="form-group">
-                    <textarea rows="5" placeholder="Transmission Data (Message)" required></textarea>
-                </div>
-                <button type="submit" class="submit-btn">TRANSMIT TO MATRIX</button>
-            </div>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          CHENUKA WIJESUNDARA · HOSTED ON GITHUB PAGES · NO TRACKERS · JUST VIBES
         </div>
-    </section>
+        <a href="#" class="footer-back-top">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-links">
-                <a href="#features">Neural Networks</a>
-                <a href="#showcase">Matrix Protocols</a>
-                <a href="#timeline">Evolution</a>
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-                <a href="#">Documentation</a>
-                <!-- Add external links -->
-    			<a href="https://github.com/yourproject" target="_blank" rel="noopener">GitHub</a>
-            </div>
-            <div class="footer-copyright">
-                <p>&copy; 2025 NeuralGlass Interface. All quantum rights reserved across dimensions.</p>
-            </div>
-        </div>
-    </footer>
-<script src="scripts.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
-

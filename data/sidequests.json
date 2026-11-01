@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Custom CAD & 3D Printed Desk Tools",
+    "category": "3D Modeling / Fabrication",
+    "date": "2026",
+    "image": "assets/card-sidequests.png",
+    "description": "Designing functional mechanical brackets, dial housings, and cable routing organizers in CAD, tuned for dimensional accuracy on FDM 3D printers.",
+    "tags": ["CAD", "Fusion 360", "3D Printing", "Functional Design"],
+    "link": "",
+    "linkText": ""
+  },
+  {
+    "title": "Retro Audio Synthesis & Chiptunes",
+    "category": "Sound Design",
+    "date": "2025",
+    "image": "assets/card-sidequests.png",
+    "description": "Exploring FM synthesis, vintage square-wave bleeps, and environmental maritime soundscapes for indie game atmospheres and soundtracks.",
+    "tags": ["Audio", "Synthesizers", "Sound Design", "Atmosphere"],
+    "link": "",
+    "linkText": ""
+  },
+  {
+    "title": "Structural Statics & Truss Visualizer",
+    "category": "Engineering / Code",
+    "date": "2025",
+    "image": "assets/card-sidequests.png",
+    "description": "Writing quick computational scripts in Python to calculate member axial forces in 2D bridge trusses using the method of joints and plotting the load distribution.",
+    "tags": ["Python", "Mechanics", "Trusses", "Statics"],
+    "link": "",
+    "linkText": ""
+  }
+]
