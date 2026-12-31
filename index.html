@@ -1,23 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chenuka Wijesundara</title>
-  <meta name="description" content="Personal portfolio of Chenuka Wijesundara. Civil engineering student, indie game developer, and electronics tinkerer.">
-  
+  <meta name="description" content="Personal portfolio of Chenuka Wijesundara. Civil engineering student, indie game developer, and electronics tinkerer." />
+
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
   <!-- Canonical & Social Meta -->
-  <link rel="canonical" href="https://sylvie-wi.github.io/">
-  <meta property="og:title" content="Chenuka Wijesundara">
-  <meta property="og:description" content="Undergraduate student in Civil Engineering, indie game developer, and electronics tinkerer.">
-  <meta property="og:url" content="https://sylvie-wi.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://sylvie-wi.github.io/assets/card-games.png">
+  <link rel="canonical" href="https://sylvie-wi.github.io/" />
+  <meta property="og:title" content="Chenuka Wijesundara" />
+  <meta property="og:description" content="Undergraduate student in Civil Engineering, indie game developer, and electronics tinkerer." />
+  <meta property="og:url" content="https://sylvie-wi.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://sylvie-wi.github.io/assets/card-games.png" />
 
   <!-- Structured Data (Schema.org JSON-LD for Google & AI Overviews) -->
   <script type="application/ld+json">
@@ -46,204 +46,10 @@
   }
   </script>
 
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" href="assets/sylvie-logo.png">
+  <link rel="icon" type="image/png" href="/assets/sylvie-logo.png" />
 </head>
 <body>
-
-  <!-- Sticky Site Header with Pinned Retro Ribbon -->
-  <header class="site-header">
-    <div class="retro-ribbon">
-      <div class="stripe stripe-1"></div>
-      <div class="stripe stripe-2"></div>
-      <div class="stripe stripe-3"></div>
-      <div class="stripe stripe-4"></div>
-      <div class="stripe stripe-5"></div>
-      <div class="stripe stripe-6"></div>
-      <div class="stripe stripe-7"></div>
-    </div>
-
-    <div class="container">
-      <nav class="nav-bar">
-        <a href="index.html" class="brand-block">
-          <span class="brand-name">Chenuka Wijesundara</span>
-        </a>
-
-        <ul class="nav-links">
-          <li><a href="index.html" class="nav-link active">[HOME]</a></li>
-          <li><a href="games.html" class="nav-link">[GAME-DEV]</a></li>
-          <li><a href="electronics.html" class="nav-link">[ELECTRONICS]</a></li>
-          <li><a href="sidequests.html" class="nav-link">[SIDE QUESTS]</a></li>
-          <li><a href="contact.html" class="nav-link">[CONTACT]</a></li>
-          <li><button id="crt-toggle" class="crt-toggle-btn" title="Toggle retro CRT scanlines and phosphor bloom">CRT: [OFF]</button></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <!-- Main Hero & Intro Section -->
-  <main class="container">
-    <section class="hero">
-      <div class="hero-name-block">
-        <h1 class="hero-title">Chenuka Wijesundara</h1>
-      </div>
-
-      <div class="hero-story">
-        <p>
-          I am an undergraduate student in Civil Engineering, but I also have a lot of random stuff as hobbies. Making games, meddling with electronics, and any other random thing my friends invite me to.
-        </p>
-      </div>
-
-      <div class="hero-actions">
-        <a href="#sectors" class="btn-retro btn-primary">EXPLORE MY PROJECTS ↓</a>
-        <a href="contact.html" class="btn-retro btn-secondary">FIND ME ONLINE 📡</a>
-      </div>
-    </section>
-
-    <!-- Cards Section: Sectors -->
-    <section id="sectors">
-      <div class="section-header">
-        <h2 class="section-title">Things I Do Outside Civil Engineering</h2>
-        <div class="section-line"></div>
-      </div>
-
-      <div class="cards-grid">
-        
-        <!-- CARD 1: GAMES -->
-        <a href="games.html" class="retro-card">
-          <div class="card-top-stripe" style="background: var(--retro-orange);"></div>
-          <div class="card-media">
-            <img src="assets/card-games.png" alt="Game Development Card Preview">
-          </div>
-          <div class="card-body">
-            <span class="card-category">GAME DEVELOPMENT</span>
-            <h3 class="card-title">
-              Game Development
-              <span style="font-size: 1rem; color: var(--retro-orange);">▶</span>
-            </h3>
-            <p class="card-desc">
-              Custom physics-driven mechanics, localized 3D weather systems, and experimental gameplay built in Godot 4.
-            </p>
-            <div class="card-tags">
-              <span class="tag">Godot 4</span>
-              <span class="tag">GDScript</span>
-              <span class="tag">Custom Shaders</span>
-              <span class="tag">3D Sailing</span>
-            </div>
-            <div class="card-arrow">
-              <span>Explore Game Dev</span>
-              <span>→</span>
-            </div>
-          </div>
-        </a>
-
-        <!-- CARD 2: ELECTRONICS -->
-        <a href="electronics.html" class="retro-card">
-          <div class="card-top-stripe" style="background: var(--retro-teal);"></div>
-          <div class="card-media">
-            <img src="assets/card-electronics.png" alt="Electronics Card Preview">
-          </div>
-          <div class="card-body">
-            <span class="card-category">HARDWARE & CIRCUITS</span>
-            <h3 class="card-title">
-              Electronics
-              <span style="font-size: 1rem; color: var(--retro-teal);">⚡</span>
-            </h3>
-            <p class="card-desc">
-              Microcontroller projects, ESP32 telemetry nodes, custom desk macro controllers, and workbench soldering.
-            </p>
-            <div class="card-tags">
-              <span class="tag">ESP32</span>
-              <span class="tag">Arduino</span>
-              <span class="tag">Sensors</span>
-              <span class="tag">Soldering</span>
-              <span class="tag">PCB</span>
-            </div>
-            <div class="card-arrow">
-              <span>Open Electronics Lab</span>
-              <span>→</span>
-            </div>
-          </div>
-        </a>
-
-        <!-- CARD 3: SIDE QUESTS -->
-        <a href="sidequests.html" class="retro-card">
-          <div class="card-top-stripe" style="background: var(--retro-peach);"></div>
-          <div class="card-media">
-            <img src="assets/card-sidequests.png" alt="Side Quests Card Preview">
-          </div>
-          <div class="card-body">
-            <span class="card-category">EXPERIMENTS & PURSUITS</span>
-            <h3 class="card-title">
-              Side Quests
-              <span style="font-size: 1rem; color: var(--retro-peach);">🛠️</span>
-            </h3>
-            <p class="card-desc">
-              Functional 3D CAD modeling, custom 3D prints, retro audio synthesis, and miscellaneous creative experiments.
-            </p>
-            <div class="card-tags">
-              <span class="tag">3D CAD</span>
-              <span class="tag">3D Printing</span>
-              <span class="tag">Sound Design</span>
-              <span class="tag">Maker</span>
-            </div>
-            <div class="card-arrow">
-              <span>View Side Quests</span>
-              <span>→</span>
-            </div>
-          </div>
-        </a>
-
-      </div>
-    </section>
-
-    <!-- Transmissions / Social Links -->
-    <section class="transmissions-bar">
-      <div class="transmissions-header">
-        <div class="transmissions-title">
-          <span>📡</span>
-          <span>FIND ME HERE</span>
-        </div>
-        <a href="contact.html" style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--retro-orange); text-decoration: none;">All Project Feeds →</a>
-      </div>
-
-      <div class="social-buttons">
-        <a href="https://github.com/sylvie-wi" target="_blank" rel="noopener noreferrer" class="social-btn">
-          <span>🐙</span>
-          <span>GitHub</span>
-        </a>
-        <a href="https://www.artstation.com/chenuka_wy" target="_blank" rel="noopener noreferrer" class="social-btn">
-          <span>🎨</span>
-          <span>ArtStation</span>
-        </a>
-        <a href="https://sketchfab.com/chenuka_wy" target="_blank" rel="noopener noreferrer" class="social-btn">
-          <span>🧊</span>
-          <span>Sketchfab</span>
-        </a>
-        <a href="https://www.youtube.com/@chenuka_wy" target="_blank" rel="noopener noreferrer" class="social-btn">
-          <span>📺</span>
-          <span>YouTube</span>
-        </a>
-        <a href="https://www.tiktok.com/@chenuka_wy" target="_blank" rel="noopener noreferrer" class="social-btn">
-          <span>📱</span>
-          <span>TikTok</span>
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-info">
-          CHENUKA WIJESUNDARA · HOSTED ON GITHUB PAGES · NO TRACKERS · JUST VIBES
-        </div>
-        <a href="#" class="footer-back-top">BACK TO TOP ↑</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
